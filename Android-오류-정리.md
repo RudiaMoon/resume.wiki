@@ -6,5 +6,7 @@ at com.merck.mbooksreader.activity.NoticeActivity$1.onClick(NoticeActivity.java:
 해결방법 : getApplicationContext가 아닌 해당 액티비티.class로 사용해서 실행시킴.
 
 # xml Class Cast 오류
-java.lang.ClassCastException: android.widget.ToggleButton cannot be cast to android.app.Activity
+1) java.lang.ClassCastException: android.widget.ToggleButton cannot be cast to android.app.Activity
+2)  java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.FrameLayout.setOnClickListener(android.view.View$OnClickListener)' on a null object reference
+
 해결방법 : 액티비티에 선언한 xml 타입이 달라서 나오는 이슈. xml변경하든 액티비티 소스 변경하기!
