@@ -7,3 +7,15 @@ http://lsit81.tistory.com/entry/Android-RelativeLayout-%EB%B0%B0%EC%B9%98-%EA%B4
 
 - LinearLayout weight 
 http://recipes4dev.tistory.com/89
+
+- 프린터 인쇄
+ - 설명 URL : 
+  1) http://limts28.tistory.com/469
+  2) http://blog.tstore.co.kr/110
+  3) http://fishpoint.tistory.com/1396
+  4) https://github.com/ervitis/EasyPrinter/blob/master/src/com/easyprinter/MainActivity.java
+ - 팀장님이 찾아준 소스 URL:
+
+- 해결한 소스 URL : https://github.com/mobileprint/android-print-sdk 
+  printSDKSample폴더 임포트 시키고 menifest에 MainActivity 지움 / compileSDK는 19버전으로 맞추기
+
