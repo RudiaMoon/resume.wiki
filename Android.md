@@ -1,3 +1,4 @@
+- [안드로이드 앱 개발자가 제안하는 디자인 방법론 – 3. DPI, DIP(DP) 개념](goo.gl/YRXDBp)
 - EditText 초기 자동 포커스 막기.(http://egloos.zum.com/uknowapps/v/1812401)
   - Android 상위에 포커스 막기. android:focusable="true"android:focusableInTouchMode="true"
 
